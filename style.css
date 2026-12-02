@@ -279,3 +279,136 @@ h2 {
 #leaderboard {
     background-color: #f9f9f9;
 }
+
+
+/* ===================================
+   PROFESSIONAL QUIZ INTERFACE
+=================================== */
+
+body {
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #164e63
+    );
+    min-height: 100vh;
+    height: auto;
+    padding: 24px;
+    color: #f8fafc;
+}
+
+#start-screen,
+#difficulty-box,
+#leaderboard-screen {
+    width: 100%;
+    max-width: 540px;
+    padding: 40px;
+    background: #ffffff;
+    color: #334155;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+    color: #0f766e;
+    font-size: 30px;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 20px;
+}
+
+#username {
+    width: 100%;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    padding: 14px;
+}
+
+#Ins {
+    color: #0f766e;
+    font-size: 19px;
+}
+
+#start-screen ul {
+    margin: 20px 0 30px;
+    padding-left: 20px;
+}
+
+.list {
+    color: #475569;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+#start-btn,
+.Leaderboard,
+.level {
+    background: #0f766e;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 22px;
+    font-weight: 600;
+    margin: 5px;
+    transition: background 0.2s ease;
+}
+
+#start-btn:hover,
+.Leaderboard:hover,
+.level:hover {
+    background: #115e59;
+}
+
+.level:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+.level-title,
+.level-description {
+    color: #0f172a;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.Quiz {
+    width: 100%;
+    max-width: 650px;
+    transform: none;
+    text-align: center;
+}
+
+.Quiz > h1 {
+    color: #ffffff;
+}
+
+.app {
+    width: 100%;
+    color: #334155;
+}
+
+#leaderboard-content {
+    color: #334155;
+    overflow-x: auto;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 16px;
+    }
+
+    #start-screen,
+    #difficulty-box,
+    #leaderboard-screen {
+        padding: 24px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    #start-btn,
+    .Leaderboard {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
