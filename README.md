@@ -63,3 +63,12 @@ No new license is granted by this documentation. Check the repository for existi
 
 Updated application welcome screen captured locally, featuring an improved responsive layout, modern styling and enhanced readability.
 
+<!-- project-insights:begin -->
+## Project Insights
+
+![Repository analytics: language distribution and weekly commits](docs/project-insights/dashboard.svg)
+
+Statistics are refreshed weekly using GitHub repository data and default-branch commit history. Language percentages are based on GitHub-reported bytes; activity includes documentation changes and excludes automated analytics refresh commits. These are activity metrics, not code coverage or production-readiness scores.
+
+[View repository activity](https://github.com/burhanahmad878/advanced-javascript-quiz-app/graphs/commit-activity) | [Refresh workflow](https://github.com/burhanahmad878/advanced-javascript-quiz-app/actions/workflows/project-insights.yml)
+<!-- project-insights:end -->
