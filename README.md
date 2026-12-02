@@ -58,6 +58,6 @@ No new license is granted by this documentation. Check the repository for existi
 <!-- verified-visuals -->
 ## Application preview
 
-![Application preview](docs/browser.png)
+![Application preview](![Advanced Quiz Application Preview](docs/quiz-preview-v2.png))
 
-Initial application view, captured locally. QR generation and other interactions are not verified by this image.
+Updated application welcome screen captured locally.

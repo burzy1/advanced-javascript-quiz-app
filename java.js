@@ -786,6 +786,6 @@ function showLeaderboard() {
     document.getElementById("leaderboard-content").innerHTML = html;
 }
 
-if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("service-worker.js");
-}
+// if ("serviceWorker" in navigator) {
+//     navigator.serviceWorker.register("service-worker.js");
+// }
