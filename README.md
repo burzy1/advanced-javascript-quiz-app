@@ -54,3 +54,10 @@ Client-side scores are editable by users; no server authentication or shared lea
 ## License
 
 No new license is granted by this documentation. Check the repository for existing licensing terms before redistribution.
+
+<!-- verified-visuals -->
+## Application preview
+
+![Application preview](docs/browser.png)
+
+Initial application view, captured locally. QR generation and other interactions are not verified by this image.
