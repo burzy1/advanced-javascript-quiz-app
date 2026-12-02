@@ -56,8 +56,10 @@ Client-side scores are editable by users; no server authentication or shared lea
 No new license is granted by this documentation. Check the repository for existing licensing terms before redistribution.
 
 <!-- verified-visuals -->
-## Application preview
 
-![Application preview](![Advanced Quiz Application Preview](docs/quiz-preview-v2.png))
+## Application Preview
 
-Updated application welcome screen captured locally.
+![Advanced Quiz Application Preview](docs/quiz-preview-v2.png)
+
+Updated application welcome screen captured locally, featuring an improved responsive layout, modern styling and enhanced readability.
+
